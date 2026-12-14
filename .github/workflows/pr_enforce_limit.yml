@@ -16,7 +16,7 @@ jobs:
             pull-requests: write
             contents: read
         steps:
-            - uses: Homebrew/actions/limit-pull-requests@63a2d4d8d4193eab3e62b1b782ff3ab8408f5b29
+            - uses: Homebrew/actions/limit-pull-requests@9938643fc0d849caeb9950072e7d54294e160eb2
               with:
                   comment-limit: 3
                   comment: >
